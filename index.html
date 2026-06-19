@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambrish Mishra | Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Ambrish Mishra, a Software Engineer and Web Developer specializing in building premium, high-performance web applications.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <canvas id="particle-canvas"></canvas>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">AM<span>.</span></a>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link btn-nav">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" aria-label="Open Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Available for Opportunities</span>
+                    <h1>Hi, I'm <span class="gradient-text">Ambrish Mishra</span></h1>
+                    <h2>I am a <span id="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+                    <p class="hero-desc">Crafting high-performance, visually stunning, and highly responsive digital experiences with clean, efficient code.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">Hire Me</a>
+                        <a href="#" class="btn btn-secondary"><i class="fas fa-download"></i> Resume</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="blob-gradient"></div>
+                    <div class="profile-card">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=500&auto=format&fit=crop" alt="Ambrish Mishra" class="profile-img">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I am a passionate <strong>Software Engineer</strong> based in Delhi, India, dedicated to engineering interactive, robust, and scalable architectures for the modern web.</p>
+                        <p>With a strong foundation in frontend development and algorithmic problem solving, I bridge the gap between complex engineering concepts and intuitive user interfaces. My goal is always to deliver clean, maintainable systems that map flawlessly to business objectives.</p>
+                        <div class="personal-info">
+                            <div class="info-item"><i class="fas fa-map-marker-alt"></i> <span>Delhi, India</span></div>
+                            <div class="info-item"><i class="fas fa-phone-alt"></i> <span>+91 8299360816</span></div>
+                        </div>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card glass">
+                            <h3 class="stat-number" data-target="25">0</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-card glass">
+                            <h3 class="stat-number" data-target="15">0</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat-card glass">
+                            <h3 class="stat-number" data-target="10">0</h3>
+                            <p>Skills Mastered</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-card glass">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-html5 text-orange"></i> HTML5</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-line"><span style="width: 95%;"></span></div>
+                    </div>
+                    <div class="skill-card glass">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-css3-alt text-blue"></i> CSS3</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-line"><span style="width: 90%;"></span></div>
+                    </div>
+                    <div class="skill-card glass">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-js text-yellow"></i> JavaScript (Vanilla)</span>
+                            <span class="skill-percentage">88%</span>
+                        </div>
+                        <div class="progress-line"><span style="width: 88%;"></span></div>
+                    </div>
+                    <div class="skill-card glass">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fas fa-laptop-code text-purple"></i> Responsive Web Design</span>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="progress-line"><span style="width: 95%;"></span></div>
+                    </div>
+                    <div class="skill-card glass">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-git-alt text-red"></i> Git & GitHub</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-line"><span style="width: 85%;"></span></div>
+                    </div>
+                    <div class="skill-card glass">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fas fa-code text-cyan"></i> Frontend Development</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-line"><span style="width: 90%;"></span></div>
+                    </div>
+                    <div class="skill-card glass">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fas fa-brain text-pink"></i> Problem Solving</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-line"><span style="width: 85%;"></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Services I Offer</h2>
+                <div class="services-grid">
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-cubes"></i></div>
+                        <h3>Website Development</h3>
+                        <p>Architecting full-scale end-to-end web architectures optimized for speed, scale, and clean execution.</p>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-desktop"></i></div>
+                        <h3>Frontend Development</h3>
+                        <p>Translating modern design files into robust modular code structures using optimized architecture conventions.</p>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Responsive Websites</h3>
+                        <p>Ensuring pixel-perfect fluid behavior across all viewports from ultra-wide displays down to mobile devices.</p>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+                        <h3>Portfolio Websites</h3>
+                        <p>Creating high-impact personalized executive digital identities that optimize modern conversion funnel metrics.</p>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="service-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Website Maintenance</h3>
+                        <p>Continuous dynamic system monitoring, patch deployments, security upgrades, and routine asset load optimization.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card glass">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop" alt="Project One">
+                        </div>
+                        <div class="project-info">
+                            <h3>Enterprise Dashboard Platform</h3>
+                            <p>A sophisticated data analytics platform boasting rapid visualization processing speeds and elegant UI controls.</p>
+                            <div class="project-tags">
+                                <span>HTML5</span><span>CSS3</span><span>JS Vanilla</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" class="btn-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass">
+                        <div class="project-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=600&auto=format&fit=crop" alt="Project Two">
+                        </div>
+                        <div class="project-info">
+                            <h3>E-Commerce Interface Engine</h3>
+                            <p>A fast fluid storefront prototype with real-time responsive item filtering models and sleek checkout mockups.</p>
+                            <div class="project-tags">
+                                <span>CSS Grid</span><span>Animations</span><span>ES6 JS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="#" class="btn-link"><i class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Journey & Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-date">2024 - Present</span>
+                            <h3>Software Engineer</h3>
+                            <h4>Tech Solutions Corp</h4>
+                            <p>Spearheaded system migrations to vanilla standards, optimizing dynamic interface asset delivery speeds by 35% across core modules.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-date">2022 - 2024</span>
+                            <h3>Frontend Web Developer</h3>
+                            <h4>Creative Studio Lab</h4>
+                            <p>Constructed modular component frameworks across varied responsive ecosystems, managing precise stakeholder UI specifications.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <span class="timeline-date">2018 - 2022</span>
+                            <h3>Bachelor of Technology in CSE</h3>
+                            <h4>Technical University</h4>
+                            <p>Acquired robust core computer science foundations covering advanced data structures, systems architecture, and algorithmic logic paths.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Client Feedback</h2>
+                <div class="slider-container glass">
+                    <div class="testimonial-slider">
+                        <div class="testimonial-slide active">
+                            <p class="testimonial-text">"Ambrish transformed our legacy application designs into highly fluid, modular frontend frameworks. His structural execution style and dedication to speed benchmarks are exemplary."</p>
+                            <h4 class="client-name">Sarah Jenkins</h4>
+                            <p class="client-role">Product Director, FinTech Global</p>
+                        </div>
+                        <div class="testimonial-slide">
+                            <p class="testimonial-text">"Exceptional communication metrics accompanied by elite professional engineering competence. Ambrish built our flagship marketing layouts beautifully."</p>
+                            <h4 class="client-name">Rajesh Kumar</h4>
+                            <p class="client-role">Founder, ScaleUp India</p>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-btn prev-btn" aria-label="Previous Testimonial"><i class="fas fa-chevron-left"></i></button>
+                        <button class="slider-btn next-btn" aria-label="Next Testimonial"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-padding scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info-cards">
+                        <div class="info-card glass">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>ambrish.mishra@example.com</p>
+                            </div>
+                        </div>
+                        <div class="info-card glass">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+91 8299360816</p>
+                            </div>
+                        </div>
+                        <div class="info-card glass">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Delhi, India</p>
+                            </div>
+                        </div>
+                        <div class="social-wrapper">
+                            <a href="https://wa.me/918299360816" target="_blank" class="social-icon whatsapp-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i> Chat Now</a>
+                            <div class="social-icons">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container glass">
+                        <form id="portfolio-form" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required placeholder="Let's build something epic together..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Ambrish Mishra. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
